@@ -1,0 +1,9 @@
+TECH STACK:
+- React      เพราะเป็น User Interface ตรงตัวเลย ผมขก. ทำ UI เองเพราะอ่อนมากวิชา Human and Computer Interaction และเอี่ยนกับพวก CSS มาก
+- Next.Js    เพราะมันเร็ว และเหมาะกับ React 
+- Nextra     เพราะแสดง Doc โดยเฉพาะ แถมเหมาะกับ Next.Js
+
+ขั้นตอนการสร้างโปรเจต์
+- npm init -y
+- npm install next@14 react@18 react-dom@18 nextra@2.13.4 nextra-theme-docs@2.13.4
+- สร้างไฟล์ next.config.js กับ theme.config.jsx
