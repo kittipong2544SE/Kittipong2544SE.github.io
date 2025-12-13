@@ -20,7 +20,7 @@
   },
   "homepage": "https://github.com/kittipong2544SE/Kittipong2544SE.github.io#readme",
   "dependencies": {
-    "next": "^14.2.33",
+    "next": "14.2.35",
     "nextra": "^2.13.4",
     "nextra-theme-docs": "^2.13.4",
     "react": "^18.3.1",
